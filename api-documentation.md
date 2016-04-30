@@ -2,6 +2,7 @@
 * [Event API](#event-api)
   * [Server Events](#server-events)
     * [monster_added](#monster_added)
+    * [player_moved](#player_moved)
   * [Client Events](#client-events)
 * [Neteria API](#neteria-api)
   * [Autodiscover](#autodiscover)
