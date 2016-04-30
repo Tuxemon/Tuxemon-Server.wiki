@@ -17,6 +17,33 @@ This section lists all of the possible Tuxemon events that can be sent with thei
 
 Server events are events that are sent from the server to the client to notify the client of something that happened in the game. This section contains a list of all the possible Tuxemon server events.
 
+### player_moved
+Notifies the client that a player has moved to a tile.
+
+#### **Parameters:**
+
+| Parameter | Type     | Description |
+| -------- | -------- | -------- |
+| player   | str   | Name of the player who moved. |
+| map    | str   | Name of the map the player is on. |
+| tile_position | list | A list of [x, y] tile position that the player moved to. |
+| direction | str | Direction that the player moved from their original position. |
+
+#### **Example**
+
+    {
+        "euuid": "7f1d43b0-67ea-11e4-9803-0800200c9a66", 
+        "method": "NOTIFY", 
+        "event_data": {
+            "player": "someguy", 
+            "event_type": "player_moved", 
+            "map": "map1.tmx",
+            "tile_position": [4, 8],
+            "direction": "up"
+        }
+    }
+
+
 ### monster_added
 Adds a monster to a player's party.
 
