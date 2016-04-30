@@ -9,4 +9,4 @@ http://docs.tuxemon.org/
 
 #### Networking
 * [API Documentation](api-documentation)
-* [Neteria Networking](neteria-networking)
+* [Neteria Networking](https://github.com/ShadowBlip/Neteria/wiki)
