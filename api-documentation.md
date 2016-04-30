@@ -1,7 +1,7 @@
 **Contents**
 * [Event API](#event-api)
   * [Server Events](#server-events)
-    * [add_monster](#add_monster)
+    * [monster_added](#monster_added)
   * [Client Events](#client-events)
 * [Neteria API](#neteria-api)
   * [Autodiscover](#autodiscover)
@@ -17,13 +17,15 @@ This section lists all of the possible Tuxemon events that can be sent with thei
 
 Server events are events that are sent from the server to the client to notify the client of something that happened in the game. This section contains a list of all the possible Tuxemon server events.
 
-### add_monster
+### monster_added
 Adds a monster to a player's party.
 
 #### **Parameters:**
 
-    monster (str): Name of the monster being added
-    player (str): Name of the player who received the monster
+| Parameter | Type     | Description |
+| -------- | -------- | -------- |
+| monster   | str   | Name of the monster being added. |
+| player    | str   | Name of the player who received the monster. |
 
 #### **Example**
 
@@ -32,7 +34,7 @@ Adds a monster to a player's party.
         "method": "NOTIFY", 
         "event_data": {
             "player": "someguy", 
-            "event_type": "add_monster", 
+            "event_type": "monster_added", 
             "monster": "Fruitera"
         }
     }
