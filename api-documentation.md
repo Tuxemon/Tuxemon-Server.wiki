@@ -1,6 +1,7 @@
 **Contents**
 * [Event API](#event-api)
   * [Server Events](#server-events)
+    * [add_monster](#add_monster)
   * [Client Events](#client-events)
 * [Neteria API](#neteria-api)
   * [Autodiscover](#autodiscover)
