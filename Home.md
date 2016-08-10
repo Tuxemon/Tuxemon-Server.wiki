@@ -6,6 +6,8 @@ http://docs.tuxemon.org/
 ![Keyboard scrolling](http://tuxemon.org/images/tuxemon_logo.png)
 
 # Development
+#### Architecture
+* [Server Architecture Overview](Server Architecture Overview)
 
 #### Networking
 * [API Documentation](api-documentation)
