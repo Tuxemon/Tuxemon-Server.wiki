@@ -5,11 +5,6 @@
     * [player_moved](#player_moved)
   * [Client Events](#client-events)
     * [player_movement](#player_movement)
-* [Neteria API](#neteria-api)
-  * [Autodiscover](#autodiscover)
-  * [Register](#register)
-  * [Event](#event)
-  * [Server Notify](#server-notify)
 
 # Event API
 
